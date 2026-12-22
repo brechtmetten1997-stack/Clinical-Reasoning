@@ -1,5 +1,5 @@
 // Bump VERSION whenever index.html or data.json changes, so phones fetch the new course.
-const VERSION = 'cr-course-2026-12-22';
+const VERSION = 'cr-course-2026-12-22b';
 const FILES = ['./', 'index.html', 'data.json', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png'];
 
